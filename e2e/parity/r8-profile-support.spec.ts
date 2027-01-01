@@ -242,7 +242,7 @@ for (const lang of ['uk', 'en'] as const) {
       await expect(toast(page, L.saved[lang])).toBeVisible();
       const socials = calls(mock, 'PATCH', '/users/me/socials');
       expect(socials).toHaveLength(1);
-      // intentional delta (UI-DELTAS.md): Angular cannot clear a saved link, Next sends null for it
+      // intentional delta: Angular cannot clear a saved link, Next sends null for it
       expect(JSON.parse(socials[0]!.body!)).toEqual(
         test.info().project.name === 'next'
           ? { github: 'maxim-gh', telegram: null }

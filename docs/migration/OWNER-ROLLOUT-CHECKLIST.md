@@ -49,7 +49,7 @@ Lighthouse (lab, guest) on 2026-10-19 gave `/clubs` Performance 70 on Angular an
 ## 3. Gate G1 and R14
 
 - Fill `GATE-G1.md` after each step (it still has `TODO` for 50 %, 100 % and the 14-day soak).
-- R14 (SCRUM-115) needs every manifest route at 100 % for at least 30 days and zero requests served by the legacy fallback for 7 days, evidenced by a Vercel logs query attached to SCRUM-115. The preparation is in `R14-DECOMMISSION-PREP.md`.
+- R14 (SCRUM-115) needs every manifest route at 100 % for at least 30 days and zero requests served by the legacy fallback for 7 days, evidenced by a Vercel logs query attached to SCRUM-115.
 - Earliest possible R14 date = day the last route reaches 100 % + 30 days.
 
 ## Log

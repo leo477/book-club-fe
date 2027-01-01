@@ -1,7 +1,7 @@
 // R12 parity checks for the chat widget (shell) and /chats, run against BOTH targets (playwright projects `legacy` = Angular and `next`).
 // REST and the chat WebSocket are mocked by e2e/parity/r12/fixtures.ts (page.route + page.routeWebSocket), so no backend, account or
 // credential is involved. `shell.chatWidget` is switched on for Next by the local Edge Config stub (e2e/parity/r12/edge-config-server.mjs)
-// plus the bucket cookie: bucket 10 = flag on, bucket 90 = flag off (see docs/migration/PARITY-R12.md "Method"). Angular always has the widget.
+// plus the bucket cookie: bucket 10 = flag on, bucket 90 = flag off. Angular always has the widget.
 // Locators are shared by both DOMs (roles, aria-labels, placeholder, uk/en text); what differs by design is branched on the project
 // name and listed as D-N* in the report.
 import AxeBuilder from '@axe-core/playwright';
