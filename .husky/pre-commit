@@ -1,3 +1,0 @@
-npx lint-staged
-npx repomix --no-files
-git add repomix-output.md

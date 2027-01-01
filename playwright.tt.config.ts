@@ -1,6 +1,6 @@
 import { defineConfig, devices } from '@playwright/test';
 
-// Trusted Types violation capture (SCRUM-67): needs the same hermetic stack as the parity run, see docs/migration/TRUSTED-TYPES-CAPTURE.md.
+// Trusted Types violation capture (SCRUM-67): needs the same hermetic stack as the parity run.
 export default defineConfig({
   testDir: './e2e/tt',
   testMatch: ['**/*.spec.ts'],

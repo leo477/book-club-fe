@@ -1,7 +1,7 @@
 // R11 parity checks for the seven quiz routes under /clubs/:id/quizzes, run against BOTH targets (playwright projects `legacy` =
 // Angular and `next`). Every /api/v1 call is fulfilled by e2e/parity/r11/fixtures.ts through page.route, so no real backend and
 // no seeded persona is involved. Locators are shared by both DOMs (data-testid values that exist in both, roles, labels, uk/en
-// text); expectations that differ by design are written per target and listed in docs/migration/PARITY-R11.md (D-1..).
+// text); expectations that differ by design are written per target.
 import AxeBuilder from '@axe-core/playwright';
 import type { Locator, Page, Request } from '@playwright/test';
 import { mkdirSync, writeFileSync } from 'node:fs';

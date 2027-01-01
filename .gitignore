@@ -98,3 +98,11 @@ packages/*/dist
 # workspace packages
 packages/*/node_modules/
 packages/*/coverage/
+
+# AI tooling, plans and working notes stay local
+CLAUDE.md
+CLAUDE.local.md
+.github/copilot-instructions.md
+repomix-output.md
+repomix.config.json
+PLAN-*.md
